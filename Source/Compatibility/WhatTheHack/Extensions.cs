@@ -18,12 +18,9 @@ namespace GiddyUpCore.Compatibility.WhatTheHack
 
         public static _IsHacked IsHacked = _ => default;
         public static _IsActivated IsActivated = _ => default;
-
-        public const string WhatTheHackModId = "zal.whatthehack";
-        public static bool WhatTheHackEnabled = ModLister.AnyModActiveNoSuffix([WhatTheHackModId]);
         public static void Setup()
         {
-            if (!ModSettings_GiddyUp.mechanoidsEnabled || !WhatTheHackEnabled)
+            if (!ModSettings_GiddyUp.mechanoidsEnabled || !CompatibilityLoader.WhatTheHackInstalled)
                 return;
 
             IsHacked = AccessTools.MethodDelegate<_IsHacked>(

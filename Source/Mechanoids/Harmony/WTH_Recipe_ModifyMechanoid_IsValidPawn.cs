@@ -1,5 +1,5 @@
 ﻿using GiddyUp;
-using GiddyUpCore.Compatibility.WhatTheHack;
+using GiddyUpCore.Compatibility;
 using GiddyUpCore.Mechanoids;
 using HarmonyLib;
 using Verse;
@@ -10,7 +10,7 @@ namespace GiddyUpMechanoids;
 class WTH_Recipe_ModifyMechanoid_IsValidPawn
 {
     public static bool Prepare() =>
-        ModSettings_GiddyUp.mechanoidsEnabled && GiddyUpCore.Compatibility.WhatTheHack.Extensions.WhatTheHackEnabled;
+        ModSettings_GiddyUp.mechanoidsEnabled && CompatibilityLoader.WhatTheHackInstalled;
 
     static bool Prefix(RecipeWorker __instance, Pawn pawn, ref bool __result)
     { 

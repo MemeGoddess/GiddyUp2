@@ -1,5 +1,5 @@
 <Defs>
-	<RecipeDef MayRequire="zal.whatthehack">
+	<RecipeDef MayRequireAnyOf="zal.whatthehack,memegoddess.whatthehack">
 		<defName>GU_Mech_CraftGiddyUpModule</defName>
 		<label>craft Giddy-Up! module</label>
 		<description>Craft a Giddy-Up! module</description>
@@ -70,7 +70,7 @@
 	</RecipeDef>
 
 
-	<RecipeDef MayRequire="zal.whatthehack">
+	<RecipeDef MayRequireAnyOf="zal.whatthehack,memegoddess.whatthehack">
 		<defName>GU_Mech_InstallGiddyUpModule</defName>
 		<label>install Giddy-Up! module</label>
 		<description>Allows the mechanoid to be mounted by your colonists.</description>

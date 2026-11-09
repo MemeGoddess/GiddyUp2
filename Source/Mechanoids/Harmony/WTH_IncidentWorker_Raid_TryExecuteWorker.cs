@@ -5,6 +5,7 @@ using Verse.AI;
 using System.Collections.Generic;
 using System.Linq;
 using GiddyUp;
+using GiddyUpCore.Compatibility;
 using GiddyUpCore.Compatibility.WhatTheHack;
 
 namespace GiddyUpMechanoids
@@ -14,7 +15,7 @@ namespace GiddyUpMechanoids
     {
         private const string LOG_POSTFIX = "[GiddyUpMechanoids] ";
 
-        public static bool Prepare() => ModSettings_GiddyUp.mechanoidsEnabled && Extensions.WhatTheHackEnabled;
+        public static bool Prepare() => ModSettings_GiddyUp.mechanoidsEnabled && CompatibilityLoader.WhatTheHackInstalled;
 
         public static void Postfix(IncidentWorker_Raid __instance, IncidentParms parms, List<Pawn> pawns)
         {

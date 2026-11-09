@@ -280,7 +280,7 @@ public static class Setup
 
     private static void RemoveMechanoids()
     {
-        if (Extensions.WhatTheHackEnabled)
+        if (CompatibilityLoader.WhatTheHackInstalled)
         {
 
             DefDatabase<RecipeDef>.Remove(GU_Mech_DefOf.GU_Mech_InstallGiddyUpModule);

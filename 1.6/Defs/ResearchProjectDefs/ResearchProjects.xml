@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-	<ResearchProjectDef MayRequire="zal.whatthehack">
+	<ResearchProjectDef MayRequireAnyOf="zal.whatthehack,memegoddess.whatthehack">
 	<defName>GU_Mech_GiddyUpModule</defName>
 	<label>Giddy-up! module</label>
 	<tab>WTH_ResearchTab</tab>

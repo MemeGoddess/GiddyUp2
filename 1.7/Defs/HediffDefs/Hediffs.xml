@@ -1,5 +1,5 @@
   <Defs>
-      <HediffDef MayRequire="zal.whatthehack">
+      <HediffDef MayRequireAnyOf="zal.whatthehack,memegoddess.whatthehack">
 		<defName>GU_Mech_GiddyUpModule</defName>
 		<label>Giddy-Up! module installed</label>
 		<description>This mechanoid has been fitted with a Giddy-Up! module, and is rideable.</description>

@@ -29,7 +29,7 @@ namespace GiddyUpCore.Compatibility
             }
         }
 
-        public const string WhatTheHackIDsCSV = "zal.whatthehack";
+        public const string WhatTheHackIDsCSV = "zal.whatthehack,memegoddess.whatthehack";
         public static string[] WhatTheHackIDs = WhatTheHackIDsCSV.Split(',');
         public static bool WhatTheHackInstalled = ModLister.AnyModActiveNoSuffix(WhatTheHackIDs);
 
