@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GU_Mech_CraftGiddyUpModule.label>зробити модуль Giddy-Up!</GU_Mech_CraftGiddyUpModule.label>
+  <GU_Mech_CraftGiddyUpModule.description>Зробити модуль Giddy-Up!</GU_Mech_CraftGiddyUpModule.description>
+  <GU_Mech_CraftGiddyUpModule.jobString>Майструє</GU_Mech_CraftGiddyUpModule.jobString>
+  <GU_Mech_InstallGiddyUpModule.label>встановити модуль Giddy-Up!</GU_Mech_InstallGiddyUpModule.label>
+  <GU_Mech_InstallGiddyUpModule.description>Дозволяє колоністам їздити на механоїді.</GU_Mech_InstallGiddyUpModule.description>
+  <GU_Mech_InstallGiddyUpModule.jobString>Переобладнує механоїда</GU_Mech_InstallGiddyUpModule.jobString>
+</LanguageData>

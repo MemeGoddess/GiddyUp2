@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GU_Mech_GiddyUpModule.label>модуль Giddy-up!</GU_Mech_GiddyUpModule.label>
+  <GU_Mech_GiddyUpModule.description>Модуль слугує водночас сідлом та інтерфейсом механоїда й дозволяє колоністам їхати на ньому в бій, якщо на ньому немає турелі. Встановлюється лише на механоїдів, дозволених у налаштуваннях мода.</GU_Mech_GiddyUpModule.description>
+</LanguageData>
