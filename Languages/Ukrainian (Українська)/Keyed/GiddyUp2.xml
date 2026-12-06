@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BM_MinHandlingLevel_Title>Мін. тваринництво для появи верхи (Мін: {0} Макс: {1} Станд.: {2} Зараз: {3})</BM_MinHandlingLevel_Title>
+  <BM_MinHandlingLevel_Description>Вороги й гості не прибудуть верхи, якщо їхня навичка тваринництва нижча.</BM_MinHandlingLevel_Description>
+  <BM_InBiomeWeight_Title>Шанс ворожого скакуна з вашого біому (Мін: {0}% Макс: {1}% Станд.: {2}% Зараз: {3}%)</BM_InBiomeWeight_Title>
+  <BM_InBiomeWeight_Description>Шанс, що скакун ворога — з вашого біому.</BM_InBiomeWeight_Description>
+  <BM_OutBiomeWeight_Title>Шанс ворожого скакуна з будь-якого біому (Мін: {0}% Макс: {1}% Станд.: {2}% Зараз: {3}%)</BM_OutBiomeWeight_Title>
+  <BM_OutBiomeWeight_Description>Шанс, що скакун ворога — з будь-якого біому.</BM_OutBiomeWeight_Description>
+  <BM_NonWildWeight_Title>Шанс свійських тварин (Мін: {0}% Макс: {1}% Станд.: {2}% Зараз: {3}%)</BM_NonWildWeight_Title>
+  <BM_NonWildWeight_Description>Шанс, що скакун ворога — звичайна свійська тварина.</BM_NonWildWeight_Description>
+  <BM_EnemyMountChance_Title>Шанс ворога верхи (Мін: {0}% Макс: {1}% Станд.: {2}% Зараз: {3}%)</BM_EnemyMountChance_Title>
+  <BM_EnemyMountChance_Description>Шанс, що ворог прибуде в рейд верхи.</BM_EnemyMountChance_Description>
+  <BM_EnemyMountChanceTribal_Title>Шанс доіндустріального ворога верхи (Мін: {0}% Макс: {1}% Станд.: {2}% Зараз: {3}%)</BM_EnemyMountChanceTribal_Title>
+  <BM_EnemyMountChanceTribal_Description>Шанс, що доіндустріальний ворог прибуде в рейд верхи.</BM_EnemyMountChanceTribal_Description>
+  <BM_SizeOk>Верхова</BM_SizeOk>
+  <BM_SizeNotOk>Не верхова</BM_SizeNotOk>
+  <BM_DrawFront>Тварина спереду</BM_DrawFront>
+  <BM_DrawBack>Тварина позаду вершника</BM_DrawBack>
+  <GUM_ModName>Giddy-Up! Механоїди</GUM_ModName>
+  <GUM_AllowedMechs>Дозволені механоїди</GUM_AllowedMechs>
+  <GUM_DisCarCap>Ігнорувати вантажність</GUM_DisCarCap>
+  <GUM_DisCarCapText>Якщо ввімкнено, вантажність не впливає на їзду верхи. Стандартно вимкнено.</GUM_DisCarCapText>
+  <GU_BME_Tabs_Title>Налаштування мода</GU_BME_Tabs_Title>
+  <GU_BME_tab1>Змінити налаштування мода...</GU_BME_tab1>
+  <GU_BME_MountChance_Title>Шанс ворогів на механоїдах (Мін: {0}% Макс: {1}% Станд.: {2}% Зараз: {3}%)</GU_BME_MountChance_Title>
+  <GU_BME_MountChance_Description>Шанс, що на зламаному механоїді, дозволеному для їзди, сидітиме ворог.</GU_BME_MountChance_Description>
+  <GU_BME_BodySizeFilter_Title>Фільтр за розміром тіла</GU_BME_BodySizeFilter_Title>
+  <GU_BME_BodySizeFilter_Description>Фільтрувати верхових механоїдів за розміром тіла</GU_BME_BodySizeFilter_Description>
+  <GU_BME_Mechselection_Title>Оберіть верхових механоїдів</GU_BME_Mechselection_Title>
+  <GU_BME_Mechselection_Description>Фільтруйте за розміром вище й клікайте плитки, щоб зробити винятки</GU_BME_Mechselection_Description>
+  <GU_BME_Reason_NotActivated>Не можна осідлати: механоїд не активовано</GU_BME_Reason_NotActivated>
+  <GU_BME_Reason_NotHacked>Не можна осідлати: механоїд не зламано</GU_BME_Reason_NotHacked>
+  <GU_BME_Reason_NoModule>Не можна осідлати: немає верхового модуля</GU_BME_Reason_NoModule>
+  <GU_BME_Reason_Turret>Не можна осідлати: заважає турель</GU_BME_Reason_Turret>
+  <GU_BME_Reason_NotAllowed>заборонено в налаштуваннях мода</GU_BME_Reason_NotAllowed>
+  <GU_Mechanoids_Tab>Механоїди</GU_Mechanoids_Tab>
+  <GU_Car_NotReachable_DropAnimal_NPC_Message> Відвідувач не зміг дістатися місця для скакунів. Переконайтеся, що всі місця досяжні.</GU_Car_NotReachable_DropAnimal_NPC_Message>
+  <GU_Car_visitorMountChance_Title>Шанс відвідувачів верхи (Мін: {0}% Макс: {1}% Станд.: {2}% Зараз: {3}%)</GU_Car_visitorMountChance_Title>
+  <GU_Car_visitorMountChance_Description>Шанс, що відвідувачі прибудуть верхи.</GU_Car_visitorMountChance_Description>
+  <GU_Car_visitorMountChanceTribal_Title>Шанс доіндустріальних відвідувачів верхи (Мін: {0}% Макс: {1}% Станд.: {2}% Зараз: {3}%)</GU_Car_visitorMountChanceTribal_Title>
+  <GU_Car_visitorMountChanceTribal_Description>Шанс, що відвідувачі доіндустріальної фракції прибудуть верхи.</GU_Car_visitorMountChanceTribal_Description>
+  <GU_Car_GiveCaravanSpeed_Title>Бонус швидкості каравану від незвичних скакунів</GU_Car_GiveCaravanSpeed_Title>
+  <GU_Car_GiveCaravanSpeed_Description>Стандартно бонус швидкості каравану дають тварини за ванільними правилами. Цей перемикач дає бонус і тим, хто зазвичай не верховий. Він залежить від розміру, швидкості, дикості й вартості.</GU_Car_GiveCaravanSpeed_Description>
+  <GU_Car_RidePackAnimals_Title>Торговці їздять на в'ючних тваринах</GU_Car_RidePackAnimals_Title>
+  <GU_Car_RidePackAnimals_Description>Торгові каравани можуть прибувати верхи на в'ючних тваринах. Вимкніть, якщо є конфлікт модів.</GU_Car_RidePackAnimals_Description>
+  <GU_Car_Designator_GU_DropAnimal_NPC_Clear_Label>Прибрати місце скакунів гостей</GU_Car_Designator_GU_DropAnimal_NPC_Clear_Label>
+  <GU_Car_Designator_GU_DropAnimal_NPC_Clear_Description>Прибрати позначені місця для скакунів гостей</GU_Car_Designator_GU_DropAnimal_NPC_Clear_Description>
+  <GU_Car_Designator_GU_DropAnimal_NPC_Expand_Label>Місце скакунів гостей</GU_Car_Designator_GU_DropAnimal_NPC_Expand_Label>
+  <GU_Car_Designator_GU_DropAnimal_NPC_Expand_Description>Позначити місця для скакунів гостей. Торговці й відвідувачі лишатимуть скакунів на найближчому до збору місці. Ті чекатимуть там на вершника.</GU_Car_Designator_GU_DropAnimal_NPC_Expand_Description>
+  <GU_Car_No_Rider>Без вершника</GU_Car_No_Rider>
+  <GU_Car_Set_Rider>Обрати вершника</GU_Car_Set_Rider>
+  <GU_Car_PawnNotSelected>не обрано</GU_Car_PawnNotSelected>
+  <GUC_StatPart_Mounted>Верхи</GUC_StatPart_Mounted>
+  <GUC_StatPart_MountMoveSpeed>Швидкість скакуна</GUC_StatPart_MountMoveSpeed>
+  <GUC_StatPart_HandlingMultiplier>Множник тваринництва вершника</GUC_StatPart_HandlingMultiplier>
+  <GUC_StatPart_HandlingSkill>Тваринництво вершника</GUC_StatPart_HandlingSkill>
+  <GUC_StatPart_SkillReq>Потрібна для тварини навичка</GUC_StatPart_SkillReq>
+  <GUC_StatPart_LevelsAbove>Рівнів понад потрібну навичку</GUC_StatPart_LevelsAbove>
+  <GUC_StatPart_HandlingMovementImpact>Вплив рівня на швидкість</GUC_StatPart_HandlingMovementImpact>
+  <GUC_StatPart_MountTypeMultiplier>Множник типу скакуна</GUC_StatPart_MountTypeMultiplier>
+  <GUC_HandlingAccuracyImpact_Title>Вплив рівня тваринництва на влучність (Мін: {0}% Макс: {1}% Станд.: {2}% Зараз: {3}%)</GUC_HandlingAccuracyImpact_Title>
+  <GUC_HandlingAccuracyImpact_Description>Якщо тваринництво персонажа нижче потрібного для приручення, це штраф за кожен рівень, інакше — бонус за рівень.</GUC_HandlingAccuracyImpact_Description>
+  <GUC_HandlingMovementImpact_Title>Вплив рівня тваринництва на швидкість (Мін: {0}% Макс: {1}% Станд.: {2}% Зараз: {3}%)</GUC_HandlingMovementImpact_Title>
+  <GUC_HandlingMovementImpact_Description>Якщо тваринництво персонажа нижче потрібного для приручення, це штраф за кожен рівень, інакше — бонус за рівень.</GUC_HandlingMovementImpact_Description>
+  <GUC_AccuracyPenalty_Title>Штраф влучності верхи (Мін: {0}% Макс: {1}% Станд.: {2}% Зараз: {3}%)</GUC_AccuracyPenalty_Title>
+  <GUC_AccuracyPenalty_Description>Штраф влучності, коли персонаж верхи</GUC_AccuracyPenalty_Description>
+  <GUC_BodySizeFilter_Title>Фільтр за розміром тіла ({0})</GUC_BodySizeFilter_Title>
+  <GUC_BodySizeFilter_Description>Фільтрувати верхових тварин за розміром тіла</GUC_BodySizeFilter_Description>
+  <GUC_CannotMount>Не можна осідлати:</GUC_CannotMount>
+  <GUC_NotInModOptions>Не верховий вид</GUC_NotInModOptions>
+  <GUC_AnimalBusy>Тварина зайнята</GUC_AnimalBusy>
+  <GUC_NotFullyGrown>Тварина не доросла</GUC_NotFullyGrown>
+  <GUC_NeedsObedience>Тварину треба навчити</GUC_NeedsObedience>
+  <GUC_IsPoorCondition>Тварина в поганому стані</GUC_IsPoorCondition>
+  <GUC_IsRoped>Тварина на прив'язі</GUC_IsRoped>
+  <GUC_Mount>Осідлати</GUC_Mount>
+  <GUC_Mount_GodMode>Осідлати (режим бога)</GUC_Mount_GodMode>
+  <GUC_Dismount>Спішитися</GUC_Dismount>
+  <GUC_DismountWithoutHitching>Спішитися без прив'язування</GUC_DismountWithoutHitching>
+  <GUC_SwitchMount>Змінити скакуна</GUC_SwitchMount>
+  <GUC_Mountable_Tab>Верхові тварини</GUC_Mountable_Tab>
+  <GUC_DrawBehavior_Tab>Малювання</GUC_DrawBehavior_Tab>
+  <GUC_DrawBehavior_Description>Позначені тварини малюватимуться інакше (перед персонажем).</GUC_DrawBehavior_Description>
+  <GUC_Core_Tab>Основне</GUC_Core_Tab>
+  <GUC_RnR_Tab>Їзда</GUC_RnR_Tab>
+  <GUC_BattleMounts_Tab>Бойові скакуни</GUC_BattleMounts_Tab>
+  <GUC_Caravans_Tab>Каравани</GUC_Caravans_Tab>
+  <GUC_Ideology_Tab>Ideology</GUC_Ideology_Tab>
+  <GU_Enable_RnR>Модуль «Їзда»</GU_Enable_RnR>
+  <GU_Enable_RnR_Description>Вимкнення прибирає їзду мапою для зручності чи роботи. Потрібен перезапуск.</GU_Enable_RnR_Description>
+  <GU_Enable_BattleMounts>Модуль «Бойові скакуни»</GU_Enable_BattleMounts>
+  <GU_Enable_BattleMounts_Description>Вимкнення прибирає бойових скакунів у колоністів і ворогів. Потрібен перезапуск.</GU_Enable_BattleMounts_Description>
+  <GU_Enable_Caravans>Модуль «Каравани»</GU_Enable_Caravans>
+  <GU_Enable_Caravans_Description>Вимкнення прибирає їзду верхи при вході на мапу й виході з неї. Потрібен перезапуск.</GU_Enable_Caravans_Description>
+  <GU_Enable_Mechanoids>Модуль «Механоїди»</GU_Enable_Mechanoids>
+  <GU_Enable_Mechanoids_Description>Вимкнення прибирає їзду на механоїдах у колоністів і ворогів. Потрібен перезапуск.</GU_Enable_Mechanoids_Description>
+  <GU_Enable_SaddleUp>Модуль «У сідло»</GU_Enable_SaddleUp>
+  <GU_Enable_SaddleUp_Description>Вимкнення прибирає кнопку, що наказує осідлати тварину чи механоїда поблизу.</GU_Enable_SaddleUp_Description>
+  <GU_Enable_Ideology>Модуль «Ideology»</GU_Enable_Ideology>
+  <GU_Enable_Ideology_Description>Вимкнення прибирає можливості, пов'язані з DLC Ideology. Потрібен перезапуск.</GU_Enable_Ideology_Description>
+  <GU_Reset_Cache>Скинути кеш зміщень</GU_Reset_Cache>
+  <GU_Car_TooYoung>Надто молода</GU_Car_TooYoung>
+  <GU_IncompatibleEquipment>Несумісне спорядження</GU_IncompatibleEquipment>
+  <GU_CannotRide>Вершник не здатен</GU_CannotRide>
+  <GUC_TooHeavy>Надто важко</GUC_TooHeavy>
+  <GUC_DisAgeCap>Ігнорувати обмеження віку</GUC_DisAgeCap>
+  <GU_DrawOffsetEditor_Gizmo_Label>Змінити зміщення</GU_DrawOffsetEditor_Gizmo_Label>
+  <GU_DrawOffsetEditor_Gizmo_Description>Відкрити редактор зміщень малювання для: {0}.</GU_DrawOffsetEditor_Gizmo_Description>
+  <GU_DrawOffsetEditor_Title>{0} :: {1} :: {2}</GU_DrawOffsetEditor_Title>
+  <GU_DrawOffsetEditor_SavePatch>Експортувати патчі</GU_DrawOffsetEditor_SavePatch>
+  <GU_DrawOffsetEditor_Reset>Скинути</GU_DrawOffsetEditor_Reset>
+  <GU_DrawOffsetEditor_SaveFailed>Не вдалося зберегти патч зміщення для {0}. Подробиці в журналі.</GU_DrawOffsetEditor_SaveFailed>
+  <GU_RR_NoMountedHunting_Title>Не полювати верхи</GU_RR_NoMountedHunting_Title>
+  <GU_RR_NoMountedHunting_Description>Забороняє полювання верхи. Радимо вмикати з Combat Extended, бо інакше тварини можуть постраждати.</GU_RR_NoMountedHunting_Description>
+  <GU_RR_AutomountDisabledByDefault_Title>Автосідлання стандартно вимкнене</GU_RR_AutomountDisabledByDefault_Title>
+  <GU_RR_AutomountDisabledByDefault_Description>У нових тварин автосідлання буде вимкнене.</GU_RR_AutomountDisabledByDefault_Description>
+  <GU_RR_DisableSlavePawnColumn_Title>Без стовпця дозволу рабам</GU_RR_DisableSlavePawnColumn_Title>
+  <GU_RR_DisableSlavePawnColumn_Description>Прибирає на вкладці тварин стовпець дозволу рабам на автосідлання. Діє після перезапуску.</GU_RR_DisableSlavePawnColumn_Description>
+  <GU_RR_MinAutoMountDistance_Title>Шукати скакуна, якщо шлях довший за... (Мін: {0} Макс: {1} Станд.: {2} Зараз: {3})</GU_RR_MinAutoMountDistance_Title>
+  <GU_RR_MinAutoMountDistance_Description>Персонаж шукатиме скакуна, якщо шлях роботи довший за цю межу. Враховуються всі кроки, напр. підняти й віднести на склад.</GU_RR_MinAutoMountDistance_Description>
+  <GU_RR_MinAutoMountDistanceFromAnimal_Title>Макс. відстань до тварини (Мін: {0} Макс: {1} Станд.: {2} Зараз: {3})</GU_RR_MinAutoMountDistanceFromAnimal_Title>
+  <GU_RR_MinAutoMountDistanceFromAnimal_Description>Якщо скакун ближче за цю межу, персонаж розгляне поїздку верхи.</GU_RR_MinAutoMountDistanceFromAnimal_Description>
+  <GU_RR_AutoHitchDistance_Title>Межа автоприв'язування (Мін: {0} Макс: {1} Станд.: {2} Зараз: {3})</GU_RR_AutoHitchDistance_Title>
+  <GU_RR_AutoHitchDistance_Description>Персонаж спершу спробує лишити скакуна на позначеному місці. Якщо найближче до цілі далі за цю межу, він його прив'яже.</GU_RR_AutoHitchDistance_Description>
+  <GU_RR_InjuredThreshold_Title>Межа поранення (Станд.: {2}% Зараз: {3}%)</GU_RR_InjuredThreshold_Title>
+  <GU_RR_InjuredThreshold_Description>Тварину не можна осідлати, якщо її здоров'я нижче цієї межі.</GU_RR_InjuredThreshold_Description>
+  <GU_RR_Designator_GU_DropAnimal_Expand_Label>Місце скакунів</GU_RR_Designator_GU_DropAnimal_Expand_Label>
+  <GU_RR_Designator_GU_DropAnimal_Expand_Description>Тут лишатимуть скакунів, яким не потрібен загін. Решту відведуть у найближчий загін.</GU_RR_Designator_GU_DropAnimal_Expand_Description>
+  <GU_RR_Designator_GU_DropAnimal_Clear_Label>Прибрати місце скакунів</GU_RR_Designator_GU_DropAnimal_Clear_Label>
+  <GU_RR_Designator_GU_DropAnimal_Clear_Description>Прибирає місця скакунів.</GU_RR_Designator_GU_DropAnimal_Clear_Description>
+  <GU_RR_Designator_GU_NoMount_Clear_Label>Прибрати заборону їзди</GU_RR_Designator_GU_NoMount_Clear_Label>
+  <GU_RR_Designator_GU_NoMount_Clear_Description>Прибирає зону заборони їзди.</GU_RR_Designator_GU_NoMount_Clear_Description>
+  <GU_RR_Designator_GU_NoMount_Expand_Label>Розширити заборону їзди</GU_RR_Designator_GU_NoMount_Expand_Label>
+  <GU_RR_Designator_GU_NoMount_Expand_Description>У цій зоні персонажі не їздитимуть верхи. Якщо ціль у ній, скакуна лишать на найближчому місці, а якщо йому потрібен загін — у загоні.</GU_RR_Designator_GU_NoMount_Expand_Description>
+  <GU_RR_NoDropAnimal_Label>Немає місць скакунів</GU_RR_NoDropAnimal_Label>
+  <GU_RR_NoDropAnimal_Description>Є зона заборони їзди, але немає місць для скакунів.</GU_RR_NoDropAnimal_Description>
+  <GU_RR_NotReachable_DropAnimal_Message>Колоніст не зміг дістатися місця скакунів: {0}.</GU_RR_NotReachable_DropAnimal_Message>
+  <GU_RR_Gizmo_LeaveRider_Label>Лишити вершника</GU_RR_Gizmo_LeaveRider_Label>
+  <GU_RR_Gizmo_LeaveRider_Description>Наказати тварині не чекати на вершника.</GU_RR_Gizmo_LeaveRider_Description>
+  <GU_RR_WaitForRiderTimer_Title>Час очікування вершника (Мін: {0} Макс: {1} Станд.: {2} Зараз: {3} год)</GU_RR_WaitForRiderTimer_Title>
+  <GU_RR_WaitForRiderTimer_Description>Скільки тварина чекає, якщо вершник спішився, але може повернутися. У разі потреби, як-от голод, вона піде раніше.</GU_RR_WaitForRiderTimer_Description>
+  <QM_Mount_Description>Осідлати найближчу тварину.</QM_Mount_Description>
+  <QM_Dismount_Description>Спішитися.</QM_Dismount_Description>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Mount.reportString>Сідлає</Mount.reportString>
+  <Mounted.reportString>Під вершником</Mounted.reportString>
+  <Dismount.reportString>Спішується</Dismount.reportString>
+  <WaitForRider.reportString>Чекає на вершника</WaitForRider.reportString>
+</LanguageData>
