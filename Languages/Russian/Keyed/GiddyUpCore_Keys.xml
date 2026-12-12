@@ -23,10 +23,10 @@
  <GUC_DrawFront>Животное спереди</GUC_DrawFront>
  <GUC_DrawBack>Животное позади наездника</GUC_DrawBack>
  
- <GUC_NotInModOptions>Нельзя оседлать, животное запрещено в настройках мода</GUC_NotInModOptions>
- <GUC_AnimalBusy>Нельзя оседлать, животное занято</GUC_AnimalBusy>
- <GUC_NotFullyGrown>Нельзя оседлать, животное ещё не полностью выросло</GUC_NotFullyGrown>
- <GUC_NeedsObedience>Нельзя оседлать, животное нужно обучить покорности</GUC_NeedsObedience>
+ <GUC_NotInModOptions>езда верхом запрещена в настройках мода</GUC_NotInModOptions>
+ <GUC_AnimalBusy>уже выполняется другое задание</GUC_AnimalBusy>
+ <GUC_NotFullyGrown>животное ещё не выросло</GUC_NotFullyGrown>
+ <GUC_NeedsObedience>животное нужно приручить</GUC_NeedsObedience>
  <GUC_Mount>Оседлать</GUC_Mount>
  <GUC_Dismount>Спешиться</GUC_Dismount>
  <GUC_DisAgeCap>Игнорировать возрастное ограничение</GUC_DisAgeCap>

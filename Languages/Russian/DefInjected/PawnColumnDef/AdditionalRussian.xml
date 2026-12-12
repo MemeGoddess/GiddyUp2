@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AllowedToRide.headerTip>Может садиться верхом на животных без приказа.</AllowedToRide.headerTip>
+  <MountableByColonists.headerTip>Поселенцы могут оседлать это животное без приказа.</MountableByColonists.headerTip>
+  <MountableBySlaves.headerTip>Рабы могут оседлать это животное без приказа.</MountableBySlaves.headerTip>
+</LanguageData>
