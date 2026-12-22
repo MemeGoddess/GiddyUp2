@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BM_MinHandlingLevel_Description>Враги и гости могут прибыть верхом, только если их навык животноводства достиг указанного уровня.</BM_MinHandlingLevel_Description>
+  <BM_MinHandlingLevel_Title>Мин. уровень животноводства для прибытия верхом (мин. {0}, макс. {1}, по умолчанию {2}, сейчас {3})</BM_MinHandlingLevel_Title>
+  <GUC_BattleMounts_Tab>Бой верхом</GUC_BattleMounts_Tab>
+  <GUC_CannotMount>Нельзя оседлать: </GUC_CannotMount>
+  <GUC_Caravans_Tab>Караваны</GUC_Caravans_Tab>
+  <GUC_Core_Tab>Основное</GUC_Core_Tab>
+  <GUC_DismountWithoutHitching>Спешиться, не привязывая животное</GUC_DismountWithoutHitching>
+  <GUC_DrawBehavior_Description>Отмеченные животные будут отображаться перед наездниками.</GUC_DrawBehavior_Description>
+  <GUC_DrawBehavior_Tab>Отображение</GUC_DrawBehavior_Tab>
+  <GUC_IsPoorCondition>плохое состояние</GUC_IsPoorCondition>
+  <GUC_IsRoped>животное ведут на верёвке</GUC_IsRoped>
+  <GUC_Mountable_Tab>Ездовые животные</GUC_Mountable_Tab>
+  <GUC_RnR_Tab>Повседневная езда</GUC_RnR_Tab>
+  <GUC_StatPart_HandlingMovementImpact>Изменение скорости за уровень</GUC_StatPart_HandlingMovementImpact>
+  <GUC_StatPart_HandlingMultiplier>Множитель скорости за навык животноводства</GUC_StatPart_HandlingMultiplier>
+  <GUC_StatPart_HandlingSkill>Навык животноводства наездника</GUC_StatPart_HandlingSkill>
+  <GUC_StatPart_LevelsAbove>Разница с требуемым уровнем</GUC_StatPart_LevelsAbove>
+  <GUC_StatPart_MountMoveSpeed>Скорость ездового животного</GUC_StatPart_MountMoveSpeed>
+  <GUC_StatPart_MountTypeMultiplier>Множитель типа ездового животного</GUC_StatPart_MountTypeMultiplier>
+  <GUC_StatPart_Mounted>Верховая езда</GUC_StatPart_Mounted>
+  <GUC_StatPart_SkillReq>Требуемый уровень животноводства</GUC_StatPart_SkillReq>
+  <GUC_SwitchMount>Сменить ездовое животное</GUC_SwitchMount>
+  <GUC_TooHeavy>наездник слишком тяжёл</GUC_TooHeavy>
+  <GUM_AllowedMechs>Разрешённые механоиды</GUM_AllowedMechs>
+  <GUM_DisCarCap>Игнорировать грузоподъёмность</GUM_DisCarCap>
+  <GUM_DisCarCapText>Если включено, при посадке верхом грузоподъёмность не учитывается. По умолчанию выключено.</GUM_DisCarCapText>
+  <GU_BME_MountChance_Description>Вероятность того, что враг оседлает взломанного механоида. Учитываются только те механоиды, на которых разрешено ездить в настройках мода.</GU_BME_MountChance_Description>
+  <GU_BME_MountChance_Title>Шанс появления врага верхом на механоиде (мин. {0}%, макс. {1}%, по умолчанию {2}%, сейчас {3}%)</GU_BME_MountChance_Title>
+  <GU_BME_Reason_NoModule>Нельзя оседлать: не установлен модуль для езды</GU_BME_Reason_NoModule>
+  <GU_BME_Reason_NotActivated>Нельзя оседлать: механоид не активирован</GU_BME_Reason_NotActivated>
+  <GU_BME_Reason_NotAllowed>запрещено в настройках мода</GU_BME_Reason_NotAllowed>
+  <GU_BME_Reason_Turret>Нельзя оседлать: мешает турель</GU_BME_Reason_Turret>
+  <GU_CannotRide>ездить верхом невозможно</GU_CannotRide>
+  <GU_Car_GiveCaravanSpeed_Description>По умолчанию караван ускоряют только животные, на которых можно ездить в основной игре. Включите эту настройку, чтобы другие ездовые животные тоже ускоряли караван. Бонус зависит от размера, скорости, дикости и стоимости животного.</GU_Car_GiveCaravanSpeed_Description>
+  <GU_Car_GiveCaravanSpeed_Title>Бонус к скорости каравана от необычных ездовых животных</GU_Car_GiveCaravanSpeed_Title>
+  <GU_Car_RidePackAnimals_Description>Торговые караваны могут прибывать на карту верхом на своих вьючных животных. При конфликте с другим модом это поведение можно отключить.</GU_Car_RidePackAnimals_Description>
+  <GU_Car_RidePackAnimals_Title>Торговцы ездят на вьючных животных</GU_Car_RidePackAnimals_Title>
+  <GU_Car_TooYoung>наездник слишком юн</GU_Car_TooYoung>
+  <GU_DrawOffsetEditor_Gizmo_Description>Открыть редактор смещения изображения ({0}).</GU_DrawOffsetEditor_Gizmo_Description>
+  <GU_DrawOffsetEditor_Gizmo_Label>Настроить смещение изображения</GU_DrawOffsetEditor_Gizmo_Label>
+  <GU_DrawOffsetEditor_Reset>Сбросить</GU_DrawOffsetEditor_Reset>
+  <GU_DrawOffsetEditor_SavePatch>Экспортировать патчи</GU_DrawOffsetEditor_SavePatch>
+  <GU_Enable_BattleMounts>Включить модуль «Бой верхом»</GU_Enable_BattleMounts>
+  <GU_Enable_BattleMounts_Description>Если отключить модуль, поселенцы и враги перестанут сражаться верхом на животных. Изменение вступит в силу после перезапуска игры.</GU_Enable_BattleMounts_Description>
+  <GU_Enable_Caravans>Включить модуль «Караваны»</GU_Enable_Caravans>
+  <GU_Enable_Caravans_Description>Если отключить модуль, поселенцы и союзники перестанут въезжать на карту и покидать её верхом. Изменение вступит в силу после перезапуска игры.</GU_Enable_Caravans_Description>
+  <GU_Enable_Ideology>Включить модуль Ideology</GU_Enable_Ideology>
+  <GU_Enable_Ideology_Description>Если отключить модуль, функции мода, связанные с дополнением Ideology, станут недоступны. Изменение вступит в силу после перезапуска игры.</GU_Enable_Ideology_Description>
+  <GU_Enable_Mechanoids>Включить модуль «Механоиды»</GU_Enable_Mechanoids>
+  <GU_Enable_Mechanoids_Description>Если отключить модуль, поселенцы и враги перестанут ездить на механоидах. Изменение вступит в силу после перезапуска игры.</GU_Enable_Mechanoids_Description>
+  <GU_Enable_RnR>Включить модуль «Повседневная езда»</GU_Enable_RnR>
+  <GU_Enable_RnR_Description>Если отключить модуль, персонажи перестанут ездить верхом по карте по своим делам и для выполнения заданий. Изменение вступит в силу после перезапуска игры.</GU_Enable_RnR_Description>
+  <GU_Enable_SaddleUp>Включить модуль быстрого оседлания</GU_Enable_SaddleUp>
+  <GU_Enable_SaddleUp_Description>Если отключить модуль, исчезнет кнопка, которая позволяет оседлать ближайшее животное или механоида.</GU_Enable_SaddleUp_Description>
+  <GU_IncompatibleEquipment>несовместимое снаряжение</GU_IncompatibleEquipment>
+  <GU_Mechanoids_Tab>Механоиды</GU_Mechanoids_Tab>
+  <GU_RR_AutoHitchDistance_Description>Наездник сначала ищет место для животного в отмеченной зоне или загоне. Если ближайшее место слишком далеко от цели, он попытается привязать животное поблизости от неё.</GU_RR_AutoHitchDistance_Description>
+  <GU_RR_AutoHitchDistance_Title>Порог расстояния для автоматической привязи (мин. {0}, макс. {1}, по умолчанию {2}, сейчас {3})</GU_RR_AutoHitchDistance_Title>
+  <GU_RR_AutomountDisabledByDefault_Description>У новых животных будет отключено автоматическое оседлание.</GU_RR_AutomountDisabledByDefault_Description>
+  <GU_RR_AutomountDisabledByDefault_Title>По умолчанию отключать автоматическое оседлание</GU_RR_AutomountDisabledByDefault_Title>
+  <GU_RR_DisableSlavePawnColumn_Description>Скрывает на вкладке «Животные» столбец, в котором можно разрешить рабам самостоятельно садиться верхом. Изменение вступит в силу после перезапуска игры.</GU_RR_DisableSlavePawnColumn_Description>
+  <GU_RR_DisableSlavePawnColumn_Title>Скрыть столбец разрешений для рабов</GU_RR_DisableSlavePawnColumn_Title>
+  <GU_RR_Gizmo_LeaveRider_Description>Приказать животному перестать ждать наездника.</GU_RR_Gizmo_LeaveRider_Description>
+  <GU_RR_Gizmo_LeaveRider_Label>Не ждать наездника</GU_RR_Gizmo_LeaveRider_Label>
+  <GU_RR_InjuredThreshold_Description>Нельзя оседлать животное, если его здоровье ниже этого порога.</GU_RR_InjuredThreshold_Description>
+  <GU_RR_InjuredThreshold_Title>Минимальное здоровье для езды верхом (по умолчанию {2}%, сейчас {3}%)</GU_RR_InjuredThreshold_Title>
+  <GU_RR_NoMountedHunting_Description>Запрещает охотиться верхом. Если вы используете Combat Extended, рекомендуем включить эту настройку, иначе во время охоты может пострадать ездовое животное.</GU_RR_NoMountedHunting_Description>
+  <GU_RR_NoMountedHunting_Title>Запретить охоту верхом</GU_RR_NoMountedHunting_Title>
+  <GU_RR_WaitForRiderTimer_Description>Если наезднику может понадобиться животное для обратного пути, после спешивания оно будет ждать его указанное время. В экстренной ситуации, например при сильном голоде, животное уйдёт раньше.</GU_RR_WaitForRiderTimer_Description>
+  <GU_RR_WaitForRiderTimer_Title>Ожидание наездника (мин. {0}, макс. {1}, по умолчанию {2} тиков, сейчас {3} ч)</GU_RR_WaitForRiderTimer_Title>
+  <GU_Reset_Cache>Сбросить кэш смещений</GU_Reset_Cache>
+  <QM_Dismount_Description>Спешиться.</QM_Dismount_Description>
+  <QM_Mount_Description>Подойти к ближайшему животному и оседлать его.</QM_Mount_Description>
+</LanguageData>
