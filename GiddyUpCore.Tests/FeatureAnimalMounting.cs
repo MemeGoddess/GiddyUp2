@@ -126,4 +126,71 @@ public class FeatureAnimalMounting : RiderAndMountTest
         Expect.AreEqual(ResourceBank.JobDefOf.Mount, result.Job.def);
         Expect.AreEqual(_mount, result.Job.targetA.Thing);
     }
+
+    [Test]
+    public void AutoMountRespectsAllowedArea()
+    {
+        using var distanceRollback = new ScopedRollback<int>(ref ModSettings_GiddyUp.minAutoMountDistance);
+        ModSettings_GiddyUp.minAutoMountDistance = 2;
+        var destination = Find.CurrentMap.AllCells.MaxBy(cell => cell.DistanceTo(_rider.Position));
+        var area = MakeAreaWithoutMount();
+
+        try
+        {
+            // Shouldn't auto mount an animal outside the rider's allowed area
+            _rider.playerSettings.AreaRestrictionInPawnCurrentMap = area;
+            Expect.IsTrue(_mount.IsForbidden(_rider), "Animal is not forbidden to the rider");
+            var job = JobMaker.MakeJob(JobDefOf.Goto, destination);
+            var result = new ThinkResult(job, null);
+            _rider.TryAutoMount(_rider.jobs, ref result);
+            Expect.AreEqual(job, result.Job);
+
+            // Should auto mount the same animal once it is inside the area
+            area[_mount.Position] = true;
+            result = new ThinkResult(JobMaker.MakeJob(JobDefOf.Goto, destination), null);
+            _rider.TryAutoMount(_rider.jobs, ref result);
+            Expect.AreEqual(ResourceBank.JobDefOf.Mount, result.Job.def);
+            Expect.AreEqual(_mount, result.Job.targetA.Thing);
+        }
+        finally
+        {
+            area.Delete();
+        }
+    }
+
+    [Test]
+    public void JobStartsWhenMountIsOutsideAllowedArea()
+    {
+        using var distanceRollback = new ScopedRollback<int>(ref ModSettings_GiddyUp.minAutoMountDistance);
+        ModSettings_GiddyUp.minAutoMountDistance = 2;
+        var destination = Find.CurrentMap.AllCells.Where(cell => cell.Standable(Find.CurrentMap))
+            .Where(cell => _rider.CanReach(cell, PathEndMode.OnCell, Danger.Deadly))
+            .MaxBy(cell => cell.DistanceTo(_rider.Position));
+        var area = MakeAreaWithoutMount();
+
+        try
+        {
+            // The rider picks the job up from its queue, as it does after a failed mount
+            _rider.playerSettings.AreaRestrictionInPawnCurrentMap = area;
+            _rider.jobs.StopAll();
+            _rider.jobs.jobQueue.EnqueueFirst(JobMaker.MakeJob(JobDefOf.Goto, destination));
+            _rider.jobs.EndCurrentJob(JobCondition.InterruptForced);
+
+            Expect.AreEqual(JobDefOf.Goto, _rider.CurJobDef);
+            Expect.AreEqual(destination, _rider.CurJob.targetA.Cell);
+        }
+        finally
+        {
+            area.Delete();
+        }
+    }
+
+    private Area_Allowed MakeAreaWithoutMount()
+    {
+        var map = Find.CurrentMap;
+        Expect.IsTrue(map.areaManager.TryMakeNewAllowed(out var area), "Could not make an allowed area");
+        foreach (var cell in map.AllCells)
+            area[cell] = cell != _mount.Position;
+        return area;
+    }
 }
