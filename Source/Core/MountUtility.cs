@@ -783,6 +783,9 @@ public static class MountUtility
             if (!pawn.IsAllowed(animal))
                 continue; //Disallowed
 
+            if (animal.IsForbidden(pawn))
+                continue; //Forbidden, or outside the pawn's allowed area
+
             var distancePawnToAnimal =
                 (float)Math.Pow(pawn.Position.DistanceTo(animal.Position),
                     1.05); //Penalize farther mounts to account for presumed non-straight paths
