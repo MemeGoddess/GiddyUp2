@@ -26,7 +26,7 @@ internal class Patch_NeedsToBeManagedByRope
             else
             {
                 var reservedBy = pawn.GetExtendedPawnData().ReservedBy;
-                if (reservedBy != null && reservedBy.IsFormingCaravan())
+                if (reservedBy != null && reservedBy.IsFormingCaravan() && pawn.IsFitForCaravan(reservedBy, out _))
                     return false;
             }
         }

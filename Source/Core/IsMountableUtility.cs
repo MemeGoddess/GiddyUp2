@@ -215,7 +215,7 @@ public static class IsMountableUtility
 
     public static bool IsStillMountable(this Pawn animal, Pawn rider, out Reason reason)
     {
-        if (animal.IsMountable(out reason, rider))
+        if (animal.IsFitForCaravan(rider, out reason))
             return true;
         
         var animalData = animal.GetExtendedPawnData();
@@ -228,6 +228,15 @@ public static class IsMountableUtility
         return false;
 
     }
+
+    /// <summary>
+    /// Whether a caravan rider can set out on their assigned mount. If not, the mount has to be led on a rope.
+    /// Being busy passes by itself, and a mount that is being ridden or dismounted needs no rope.
+    /// Both the rope check and the leave step go by this: a mount that is neither ridden nor led stays behind,
+    /// and the caravan waits for it forever.
+    /// </summary>
+    public static bool IsFitForCaravan(this Pawn mount, Pawn rider, out Reason reason) =>
+        mount.IsMountable(out reason, rider) || reason is Reason.IsBusy or Reason.MountedByAnother;
 
     public static bool IsAllowed(this Pawn rider, Pawn animal) => rider.IsAllowed(animal.GetExtendedPawnData());
 
