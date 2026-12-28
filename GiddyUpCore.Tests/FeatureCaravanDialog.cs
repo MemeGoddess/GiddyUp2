@@ -106,9 +106,6 @@ public class FeatureCaravanDialog : RiderAndMountTest
         _dialog = null;
     }
 
-    /// <summary>
-    /// Adds the pawns to the caravan one after the other, as a player would.
-    /// </summary>
     private IEnumerator Select(params Pawn[] pawns)
     {
         if (_dialog == null)

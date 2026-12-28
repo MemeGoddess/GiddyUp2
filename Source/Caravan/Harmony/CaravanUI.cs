@@ -150,18 +150,11 @@ internal static class Patch_TransferableOneWayWidget
             return x.IsMountable(out _, rider) && mountData is { selectedForCaravan: true, ReservedBy: null };
         });
 
-    /// <summary>
-    /// Whether the caravan packs up on this map first, and rides out. A reformed caravan or a transport pod leaves
-    /// at once, so the condition of its mounts doesn't matter.
-    /// </summary>
+    //Nobody rides out in a reformed caravan or a transport pod
     private static bool RidesOut => Find.WindowStack.WindowOfType<Dialog_FormCaravan>() is { reform: false };
 
     private static bool IsUnfitToRideOut(Pawn animal) => RidesOut && (animal.Downed || animal.IsInPoorCondition());
 
-    /// <summary>
-    /// What to tell the player about a mount that is unfit to ride, or that is hungry or tired enough to become unfit
-    /// while the caravan packs. The label is short enough for the rider button's place.
-    /// </summary>
     internal static bool TryGetConditionWarning(Pawn animal, out string label, out string tooltip, out Color color)
     {
         label = tooltip = "";
