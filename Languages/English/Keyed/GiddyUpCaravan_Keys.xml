@@ -28,4 +28,8 @@
 	<GU_Car_NeedsObedience> </GU_Car_NeedsObedience>
 	<GU_Car_AnimalNotSelected> </GU_Car_AnimalNotSelected>
 	<GU_Car_PawnNotSelected>not selected</GU_Car_PawnNotSelected>
+	<GU_Car_Unfit>Unfit</GU_Car_Unfit>
+	<!-- end of the short items -->
+
+	<GU_Car_MayBecomeUnfit>May be unfit to ride by the time the caravan leaves: {0}</GU_Car_MayBecomeUnfit>
 </LanguageData>
