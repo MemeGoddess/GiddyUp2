@@ -136,7 +136,7 @@ internal static class Patch_TransferableOneWayWidget
                 return false;
             
             var extendedData = x.GetExtendedPawnData();
-            return x.IsCapableOfRiding(out _) && !x.IsTooHeavy(animal) &&
+            return x.IsCapableOfRiding(out _) && !x.IsTooHeavy(animal) && !IsUnfitToRideOut(animal) &&
                    extendedData is { selectedForCaravan: true, ReservedMount: null };
         });
 
@@ -149,6 +149,49 @@ internal static class Patch_TransferableOneWayWidget
             var mountData = x.GetExtendedPawnData();
             return x.IsMountable(out _, rider) && mountData is { selectedForCaravan: true, ReservedBy: null };
         });
+
+    //Nobody rides out in a reformed caravan or a transport pod
+    private static bool RidesOut => Find.WindowStack.WindowOfType<Dialog_FormCaravan>() is { reform: false };
+
+    private static bool IsUnfitToRideOut(Pawn animal) => RidesOut && (animal.Downed || animal.IsInPoorCondition());
+
+    internal static bool TryGetConditionWarning(Pawn animal, out string label, out string tooltip, out Color color)
+    {
+        label = tooltip = "";
+        color = Color.white;
+        if (!RidesOut)
+            return false;
+
+        var unfit = IsUnfitToRideOut(animal);
+        var causes = new List<string>();
+        if (animal.needs.food is { } food && food.CurCategory >= (unfit ? HungerCategory.UrgentlyHungry : HungerCategory.Hungry))
+            causes.Add(food.CurCategory.GetLabel());
+        if (animal.needs.rest is { } rest && rest.CurCategory >= (unfit ? RestCategory.VeryTired : RestCategory.Tired))
+            causes.Add(rest.CurCategory.GetLabel());
+
+        if (!unfit)
+        {
+            if (causes.Count == 0)
+                return false;
+            label = causes[0];
+            tooltip = "GU_Car_MayBecomeUnfit".Translate(causes.ToCommaList());
+            color = ColorLibrary.Yellow;
+            return true;
+        }
+
+        var health = animal.health.summaryHealth.SummaryHealthPercent;
+        if (health < Settings.injuredThreshold)
+            causes.Add("Health".Translate() + " " + health.ToStringPercent());
+        else if (causes.Count == 0 && animal.health.HasHediffsNeedingTend())
+            causes.Add("NeedsTendingNow".Translate());
+
+        label = "GU_Car_Unfit".Translate();
+        tooltip = "GUC_IsPoorCondition".Translate();
+        if (causes.Count > 0)
+            tooltip += ": " + causes.ToCommaList();
+        color = ColorLibrary.RedReadable;
+        return true;
+    }
 
     private static void UnsetDataForRider(ExtendedPawnData pawnData)
     {
@@ -171,12 +214,14 @@ internal static class Patch_TransferableOneWayWidget
 
         string buttonText;
         bool canMount;
+        var isEverMountable = animal.IsEverMountable();
+        string warning = "", tooltip = "";
+        var color = Color.white;
+        var hasWarning = isEverMountable && TryGetConditionWarning(animal, out warning, out tooltip, out color);
 
-        if (!animalData.selectedForCaravan ||
-            (!animal.IsMountable(out var reason, null) &&
-             (reason == Reason.NotInModOptions || reason == Reason.NotFullyGrown)))
+        if (!animalData.selectedForCaravan || !isEverMountable)
         {
-            buttonText = "";
+            buttonText = warning;
             canMount = false;
         }
         else
@@ -185,6 +230,12 @@ internal static class Patch_TransferableOneWayWidget
                 ? animalData.ReservedBy.Name.ToStringShort
                 : "GU_Car_Set_Rider".Translate();
             canMount = true;
+        }
+
+        if (hasWarning)
+        {
+            buttonText = buttonText.Colorize(color);
+            TooltipHandler.TipRegion(buttonRect, tooltip);
         }
 
         if (!canMount)

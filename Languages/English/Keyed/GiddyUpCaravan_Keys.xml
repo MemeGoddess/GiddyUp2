@@ -20,6 +20,8 @@
 	<GU_Car_Designator_GU_DropAnimal_NPC_Expand_Label>Place visitor mount spot</GU_Car_Designator_GU_DropAnimal_NPC_Expand_Label>
 	<GU_Car_Designator_GU_DropAnimal_NPC_Expand_Description>Place drop off spots for guest mounts. When traders or visitors arrive, they will temporarily leave their mounts at the mount spot closest to the place they gather. Mounts will stay near the drop off point until their rider returns. </GU_Car_Designator_GU_DropAnimal_NPC_Expand_Description>
 	
+	<GU_Car_MayBecomeUnfit>May be unfit to ride by the time the caravan leaves: {0}</GU_Car_MayBecomeUnfit>
+	
 	<!-- note for translators: The following items need to be really short to fit -->
 	<GU_Car_No_Rider>No rider</GU_Car_No_Rider>
 	<GU_Car_Set_Rider>Set rider</GU_Car_Set_Rider>
@@ -28,4 +30,5 @@
 	<GU_Car_NeedsObedience> </GU_Car_NeedsObedience>
 	<GU_Car_AnimalNotSelected> </GU_Car_AnimalNotSelected>
 	<GU_Car_PawnNotSelected>not selected</GU_Car_PawnNotSelected>
+	<GU_Car_Unfit>Unfit</GU_Car_Unfit>
 </LanguageData>
