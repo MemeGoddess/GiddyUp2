@@ -31,7 +31,8 @@ internal static class Patch_PrepareCaravan_Leave
             if (pawn.RaceProps.Animal)
                 continue;
             var pawnData = pawn.GetExtendedPawnData();
-            if (pawnData.ReservedMount != null)
+            //Already riding it. Duties are handed out again whenever a pawn joins the caravan
+            if (pawnData.ReservedMount != null && pawnData.Mount != pawnData.ReservedMount)
             {
                 if (pawnData.ReservedMount.IsStillMountable(pawn, out var reason))
                     pawn.GoMount(pawnData.ReservedMount);
